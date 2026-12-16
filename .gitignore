@@ -1,0 +1,7 @@
+# local-only config (holds the admin PIN) — never commit
+assets/js/config.local.js
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+node_modules/
